@@ -1,0 +1,21 @@
+ticker,company,sector,industry,sector_source,reference_sector
+AAPL,Apple Inc.,Technology,Consumer Electronics,Yahoo Finance (yfinance),Information Technology
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,Yahoo Finance (yfinance),Information Technology
+NVDA,NVIDIA Corporation,Technology,Semiconductors,Yahoo Finance (yfinance),Information Technology
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,Yahoo Finance (yfinance),Communication Services
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,Yahoo Finance (yfinance),Communication Services
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,Yahoo Finance (yfinance),Consumer Discretionary
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,Yahoo Finance (yfinance),Consumer Discretionary
+HD,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,Yahoo Finance (yfinance),Consumer Discretionary
+WMT,Walmart Inc.,Consumer Defensive,Discount Stores,Yahoo Finance (yfinance),Consumer Staples
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,Yahoo Finance (yfinance),Consumer Staples
+PG,The Procter & Gamble Company,Consumer Defensive,Household & Personal Products,Yahoo Finance (yfinance),Consumer Staples
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,Yahoo Finance (yfinance),Health Care
+UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,Yahoo Finance (yfinance),Health Care
+LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,Yahoo Finance (yfinance),Health Care
+JPM,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,Yahoo Finance (yfinance),Financials
+V,Visa Inc.,Financial Services,Credit Services,Yahoo Finance (yfinance),Financials
+BRK.B,Berkshire Hathaway Inc.,Financial Services,Insurance - Diversified,Yahoo Finance (yfinance),Financials
+CAT,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,Yahoo Finance (yfinance),Industrials
+XOM,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated,Yahoo Finance (yfinance),Energy
+NEE,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,Yahoo Finance (yfinance),Utilities
