@@ -4,6 +4,9 @@ An educational application to help first-time investors understand basic portfol
 
 > **Educational use only.** The app does not give financial advice, does not execute trades, and does not guarantee any return. Past performance does not predict future results.
 
+## Loom Demo
+https://www.loom.com/share/a48d8207181b42e98d4e644cccb0076d
+
 ## Quick start
 
 Requires Python 3.11 or newer.
